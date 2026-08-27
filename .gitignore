@@ -1,0 +1,56 @@
+# =========================
+# Frontend - React / Node
+# =========================
+
+etour-frontend/node_modules/
+etour-frontend/build/
+etour-frontend/dist/
+
+# Environment files
+etour-frontend/.env
+etour-frontend/.env.local
+etour-frontend/.env.development.local
+etour-frontend/.env.test.local
+etour-frontend/.env.production.local
+
+
+# =========================
+# Backend - Java / Maven
+# =========================
+
+etour/target/
+
+# Eclipse
+etour/.classpath
+etour/.project
+etour/.settings/
+
+etour/src/main/resources/application.properties
+etour/src/main/resources/application.properties.backup
+# Java compiled files
+*.class
+
+
+# =========================
+# IDE
+# =========================
+
+.vscode/
+.idea/
+
+
+# =========================
+# Environment / Secrets
+# =========================
+
+.env
+.env.*
+!.env.example
+
+
+# =========================
+# OS files
+# =========================
+
+.DS_Store
+Thumbs.db
